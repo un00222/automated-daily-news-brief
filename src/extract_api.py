@@ -110,9 +110,12 @@ def main():
     # Print results
     print("Raw articles:", len(articles))
     print("Clean articles:", len(valid_articles))
-
-    print("First clean article:")
-    print(clean_articles[0])
+    
+    if valid_articles:
+        print("First clean article:")
+        print(valid_articles[0])
+    else:
+        print("No valid articles found.")
 
 
 if __name__ == "__main__":
