@@ -1,41 +1,76 @@
-import json
 
+import json
 from pathlib import Path
 
-def main():
 
+def main():
     print("Starting data combination...")
 
     # Find the project root directory
     project_root = Path(__file__).resolve().parents[1]
 
-    # Load the processed data from both sources
-    gaurdian_file = project_root / "data" / "processed" / "clean_api.json"
+    # Define input file paths
+    guardian_file = project_root / "data" / "processed" / "clean_api.json"
     npr_file = project_root / "data" / "processed" / "clean_rss.json"
 
-    # Read the processed data
-    with open(gaurdian_file, "r", encoding="utf-8") as file:
-        gaurdian_data = json.load(file)
+    # Load Guardian articles
+    with open(guardian_file, "r", encoding="utf-8") as file:
+        guardian_data = json.load(file)
 
+    # Load NPR articles
     with open(npr_file, "r", encoding="utf-8") as file:
         npr_data = json.load(file)
 
-    # Combine the data
-    combined_data = gaurdian_data + npr_data
+    # Combine articles from both sources
+    combined_data = guardian_data + npr_data
 
-    # create combined folder
-    combined_folder = project_root / "data" / "combined"
-    combined_folder.mkdir(parents=True, exist_ok=True)  
+    # Initialize deduplication variables
+    unique_urls = set()
+    deduplicated_data = []
+    missing_url_count = 0
+    duplicate_count = 0
 
-    # Save the combined data
-    combined_file = combined_folder / "combined_data.json"
-    with open(combined_file, "w", encoding="utf-8") as file:
-        json.dump(combined_data, file, ensure_ascii=False, indent=4)
+    # Remove articles with missing or duplicate URLs
+    for article in combined_data:
+        article_url = article.get("url")
 
-    print("Guardian articles:", len(gaurdian_data))
+        if not article_url:
+            missing_url_count += 1
+
+        elif article_url in unique_urls:
+            duplicate_count += 1
+
+        else:
+            unique_urls.add(article_url)
+            deduplicated_data.append(article)
+
+    # Print data quality results
+    print("\nData quality results:")
+    print("Guardian articles:", len(guardian_data))
     print("NPR articles:", len(npr_data))
-    print("Total combined articles:", len(combined_data))
-    print("Combined data saved to:", combined_file)
+    print("Total articles before deduplication:", len(combined_data))
+    print("Articles with missing URLs:", missing_url_count)
+    print("Duplicate articles removed:", duplicate_count)
+    print("Total unique articles:", len(deduplicated_data))
+
+    # Create the combined data folder
+    combined_folder = project_root / "data" / "combined"
+    combined_folder.mkdir(parents=True, exist_ok=True)
+
+    # Define output file path
+    combined_file = combined_folder / "combined_data.json"
+
+    # Save deduplicated articles
+    with open(combined_file, "w", encoding="utf-8") as file:
+        json.dump(
+            deduplicated_data,
+            file,
+            ensure_ascii=False,
+            indent=4
+        )
+
+    print("\nCombined data saved to:", combined_file)
+
 
 if __name__ == "__main__":
     main()

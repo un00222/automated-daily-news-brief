@@ -1,27 +1,27 @@
 [
     {
-        "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+        "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
         "title_detail": {
             "type": "text/plain",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection"
+            "value": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker"
         },
-        "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+        "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
         "summary_detail": {
             "type": "text/html",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter."
+            "value": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows."
         },
-        "published": "Tue, 08 Dec 2026 20:05:27 -0500",
+        "published": "Wed, 09 Dec 2026 18:47:39 -0500",
         "published_parsed": [
             2026,
             12,
             9,
-            1,
-            5,
-            27,
+            23,
+            47,
+            39,
             2,
             343,
             0
@@ -30,523 +30,523 @@
             {
                 "rel": "alternate",
                 "type": "text/html",
-                "href": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting"
+                "href": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
             }
         ],
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-        "id": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+        "id": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
         "guidislink": false,
         "content": [
             {
                 "type": "text/html",
                 "language": null,
                 "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"A woman mourns at a makeshift memorial for the victims of a Feb. 10 deadly mass shooting that took place at Tumbler Ridge Secondary School, in the town of Tumbler Ridge, British Columbia, Canada, three days later.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6613x4409+0+0/resize/6613x4409!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Faa%2Fda2b41c54ca38f1c8beea05b8264%2Fgettyimages-2261008686.jpg\" /><p>Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.</p><p>(Image credit: Paige Taylor White)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069908\" />"
+                "value": "<img alt=\"Nvidia\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4799x3199+0+0/resize/4799x3199!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2Fa6%2F6ebda7e640318a20270dedc8f027%2Fgettyimages-2306065551.jpg\" /><p>In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.</p><p>(Image credit: Maxime Buathier)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071012\" />"
             }
         ],
         "authors": [
             {
-                "name": "Katie McQue"
+                "name": "John Ruwitch"
             }
         ],
-        "author": "Katie McQue",
+        "author": "John Ruwitch",
         "author_detail": {
-            "name": "Katie McQue"
+            "name": "John Ruwitch"
         }
     },
     {
-        "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+        "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
         "title_detail": {
             "type": "text/plain",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts"
+            "value": "The Federal Reserve raises key interest rate despite pressure from Trump to cut"
         },
-        "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+        "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
         "summary_detail": {
             "type": "text/html",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found."
+            "value": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates."
         },
-        "published": "Tue, 08 Dec 2026 19:00:54 -0500",
+        "published": "Wed, 09 Dec 2026 14:05:41 -0500",
         "published_parsed": [
             2026,
             12,
             9,
-            0,
-            0,
-            54,
-            2,
-            343,
-            0
-        ],
-        "links": [
-            {
-                "rel": "alternate",
-                "type": "text/html",
-                "href": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia"
-            }
-        ],
-        "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-        "id": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-        "guidislink": false,
-        "content": [
-            {
-                "type": "text/html",
-                "language": null,
-                "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"A shuttered USAID clinic in Kitwe, Zambia. The clinic provided free HIV medications and treatment to the community until it was suddenly closed in late January 2025.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8448x6336+0+0/resize/8448x6336!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2F17%2F63718f5c444582dc2e765246b395%2Fzambia-usaid-clinic-3.jpg\" /><p>After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.</p><p>(Image credit: Ben de la Cruz/NPR)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-158076\" />"
-            }
-        ],
-        "authors": [
-            {
-                "name": "Jonathan Lambert"
-            }
-        ],
-        "author": "Jonathan Lambert",
-        "author_detail": {
-            "name": "Jonathan Lambert"
-        }
-    },
-    {
-        "title": "Supreme Court heads toward possibly dismantling another federal voting law",
-        "title_detail": {
-            "type": "text/plain",
-            "language": null,
-            "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "Supreme Court heads toward possibly dismantling another federal voting law"
-        },
-        "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
-        "summary_detail": {
-            "type": "text/html",
-            "language": null,
-            "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day."
-        },
-        "published": "Tue, 08 Dec 2026 17:56:49 -0500",
-        "published_parsed": [
-            2026,
-            12,
-            8,
-            22,
-            56,
-            49,
-            1,
-            342,
-            0
-        ],
-        "links": [
-            {
-                "rel": "alternate",
-                "type": "text/html",
-                "href": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law"
-            }
-        ],
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-        "id": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-        "guidislink": false,
-        "content": [
-            {
-                "type": "text/html",
-                "language": null,
-                "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"The U.S. Supreme Court building is pictured in Washington, D.C., on Dec. 5.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x751+0+0/resize/1024x751!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2F28%2F7d3330494ca0875fdeb3293a7001%2Fgettyimages-2307878784.jpg\" /><p>The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.</p><p>(Image credit: Daniel Slim)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068032\" />"
-            }
-        ],
-        "authors": [
-            {
-                "name": "Nina Totenberg"
-            }
-        ],
-        "author": "Nina Totenberg",
-        "author_detail": {
-            "name": "Nina Totenberg"
-        }
-    },
-    {
-        "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-        "title_detail": {
-            "type": "text/plain",
-            "language": null,
-            "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza"
-        },
-        "summary": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
-        "summary_detail": {
-            "type": "text/html",
-            "language": null,
-            "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza."
-        },
-        "published": "Tue, 08 Dec 2026 15:34:56 -0500",
-        "published_parsed": [
-            2026,
-            12,
-            8,
-            20,
-            34,
-            56,
-            1,
-            342,
-            0
-        ],
-        "links": [
-            {
-                "rel": "alternate",
-                "type": "text/html",
-                "href": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
-            }
-        ],
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-        "id": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-        "guidislink": false,
-        "content": [
-            {
-                "type": "text/html",
-                "language": null,
-                "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"&lt;em&gt;NAZA&lt;/em&gt; filmmakers Yuval Abraham and Rachel Szor have faced backlash over their documentary in Israel and are currently living and working in London.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3800x2138+0+0/resize/3800x2138!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F06%2F77c04f3946fa8e5beaff0e86beb3%2F5460.jpg\" /><p>\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.</p><p>(Image credit: David Levene)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069539\" />"
-            }
-        ],
-        "authors": [
-            {
-                "name": "Dave Davies"
-            }
-        ],
-        "author": "Dave Davies",
-        "author_detail": {
-            "name": "Dave Davies"
-        }
-    },
-    {
-        "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
-        "title_detail": {
-            "type": "text/plain",
-            "language": null,
-            "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "Trump cut funding for an Arctic climate report. Scientists produced it anyway"
-        },
-        "summary": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.<br />",
-        "summary_detail": {
-            "type": "text/html",
-            "language": null,
-            "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.<br />"
-        },
-        "published": "Tue, 08 Dec 2026 14:00:00 -0500",
-        "published_parsed": [
-            2026,
-            12,
-            8,
             19,
-            0,
-            0,
-            1,
-            342,
+            5,
+            41,
+            2,
+            343,
             0
         ],
         "links": [
             {
                 "rel": "alternate",
                 "type": "text/html",
-                "href": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic"
+                "href": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
             }
         ],
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-        "id": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+        "id": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
         "guidislink": false,
         "content": [
             {
                 "type": "text/html",
                 "language": null,
                 "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"Polar bears rely on sea ice for travel, breeding and hunting seals — their main food source. This year, the maximum extent of the sea ice was the lowest since satellites started tracking it in 1979. That\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2024x1354+0+0/resize/2024x1354!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fed%2F71%2F5153795e48fb8dae6f35ca1120b2%2Fap17223672451922.jpg\" /><p>This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.<br /></p><p>(Image credit: David Goldman)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065986\" />"
+                "value": "<img alt=\"Fed Chair Kevin Warsh and colleagues pledged to restore price stability. The central bank raised its benchmark interest rate by a quarter percentage point Wednesday.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3744x2496+0+0/resize/3744x2496!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F7b%2F510f710246b38941b104a8f218c7%2Fgettyimages-2302419998-1.jpg\" /><p>The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.  </p><p>(Image credit: Alex Wong)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068232\" />"
             }
         ],
         "authors": [
             {
-                "name": "Barbara Moran"
+                "name": "Scott Horsley"
             }
         ],
-        "author": "Barbara Moran",
+        "author": "Scott Horsley",
         "author_detail": {
-            "name": "Barbara Moran"
+            "name": "Scott Horsley"
         }
     },
     {
-        "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+        "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
         "title_detail": {
             "type": "text/plain",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex"
+            "value": "Republicans are on divergent paths as they try to avoid another government shutdown"
         },
-        "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+        "summary": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government.",
         "summary_detail": {
             "type": "text/html",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection."
+            "value": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government."
         },
-        "published": "Tue, 08 Dec 2026 13:31:00 -0500",
+        "published": "Wed, 09 Dec 2026 13:20:36 -0500",
         "published_parsed": [
             2026,
             12,
-            8,
-            18,
-            31,
-            0,
-            1,
-            342,
-            0
-        ],
-        "links": [
-            {
-                "rel": "alternate",
-                "type": "text/html",
-                "href": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
-            }
-        ],
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
-        "id": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
-        "guidislink": false,
-        "content": [
-            {
-                "type": "text/html",
-                "language": null,
-                "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"The emblem of the U.S. Equal Employment Opportunity Commission is shown on a podium.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2846x2445+0+0/resize/2846x2445!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8a%2Fe0%2F8236f59249c4bd30007ab091249a%2Fap24110463113401.jpg\" /><p>For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.</p><p>(Image credit: David Zalubowski)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069289\" />"
-            }
-        ],
-        "authors": [
-            {
-                "name": "Andrea Hsu"
-            }
-        ],
-        "author": "Andrea Hsu",
-        "author_detail": {
-            "name": "Andrea Hsu"
-        }
-    },
-    {
-        "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
-        "title_detail": {
-            "type": "text/plain",
-            "language": null,
-            "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right"
-        },
-        "summary": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience.",
-        "summary_detail": {
-            "type": "text/html",
-            "language": null,
-            "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience."
-        },
-        "published": "Tue, 08 Dec 2026 10:48:09 -0500",
-        "published_parsed": [
-            2026,
-            12,
-            8,
-            15,
-            48,
             9,
-            1,
-            342,
+            18,
+            20,
+            36,
+            2,
+            343,
             0
         ],
         "links": [
             {
                 "rel": "alternate",
                 "type": "text/html",
-                "href": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo"
+                "href": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
             }
         ],
-        "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
-        "id": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+        "id": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
         "guidislink": false,
         "content": [
             {
                 "type": "text/html",
                 "language": null,
                 "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"When a patient dies of Ebola, a burial team in protective gear brings the body to the coffin, which they transport to a cemetery designated for those who have passed from the disease.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3556x2000+0+0/resize/3556x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7c%2F2a%2F0dc8e71c4188a36eff8e133e66fc%2Febola-burial-diptych.jpg\" /><p>The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience.</p><p>(Image credit: Karin Huster)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-156810\" />"
+                "value": "<img alt=\"Speaker of the House Mike Johnson, R-La., speaks alongside Rep. Blake Moore (pictured left), R-Utah, and House Majority Leader Steve Scalise, R-La., during a news conference at the U.S. Capitol on Wednesday.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8105x5403+0+0/resize/8105x5403!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F19%2F21e2a9154fbaae644cd015f554e0%2Fgettyimages-2308440685.jpg\" /><p>Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government. </p><p>(Image credit: Brendan Smialowski)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6070659\" />"
             }
         ],
         "authors": [
             {
-                "name": "Karin Huster"
+                "name": "Barbara Sprunt"
             }
         ],
-        "author": "Karin Huster",
+        "author": "Barbara Sprunt",
         "author_detail": {
-            "name": "Karin Huster"
+            "name": "Barbara Sprunt"
         }
     },
     {
-        "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+        "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
         "title_detail": {
             "type": "text/plain",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute"
+            "value": "Jensen Huang didn't start the leather jacket trend, and he won't end it either"
         },
-        "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+        "summary": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news cycle.",
         "summary_detail": {
             "type": "text/html",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father."
+            "value": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news cycle."
         },
-        "published": "Tue, 08 Dec 2026 08:59:29 -0500",
+        "published": "Wed, 09 Dec 2026 11:20:13 -0500",
         "published_parsed": [
             2026,
             12,
-            8,
+            9,
+            16,
+            20,
             13,
-            59,
-            29,
-            1,
-            342,
+            2,
+            343,
             0
         ],
         "links": [
             {
                 "rel": "alternate",
                 "type": "text/html",
-                "href": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
+                "href": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia"
             }
         ],
-        "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-        "id": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+        "id": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
         "guidislink": false,
         "content": [
             {
                 "type": "text/html",
                 "language": null,
                 "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"A man holds a sign in front of family court before a hearing related to the attack on Liang Jie Cai in the Brooklyn borough of New York, Monday, Dec. 7, 2026.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2F60%2F03c3684a48d3800097de3a13b6dd%2Fap26341686091986.jpg\" /><p>Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.</p><p>(Image credit: Seth Wenig)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-158058\" />"
+                "value": "<img alt=\"Jensen Huang delivers the keynote address during the Nvidia GTC 2025 at SAP Center in San Jose, Calif.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2800x1496+0+126/resize/2800x1496!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F7a%2F1a0aa6c745d2a62e465b7569c826%2Fgettyimages-2205754389.jpg\" /><p>Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news cycle.</p><p>(Image credit: Justin Sullivan)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068124\" />"
             }
         ],
         "authors": [
             {
-                "name": "The Associated Press"
+                "name": "Chloe Veltman"
             }
         ],
-        "author": "The Associated Press",
+        "author": "Chloe Veltman",
         "author_detail": {
-            "name": "The Associated Press"
+            "name": "Chloe Veltman"
         }
     },
     {
-        "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+        "title": "Hacks on water facilities more widespread than previously thought, new research finds",
         "title_detail": {
             "type": "text/plain",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "Alexandria Ocasio-Cortez says she will run for U.S. Senate"
+            "value": "Hacks on water facilities more widespread than previously thought, new research finds"
         },
-        "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
+        "summary": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
         "summary_detail": {
             "type": "text/html",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028."
+            "value": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries."
         },
-        "published": "Tue, 08 Dec 2026 08:58:43 -0500",
+        "published": "Wed, 09 Dec 2026 08:00:00 -0500",
         "published_parsed": [
             2026,
             12,
-            8,
+            9,
             13,
-            58,
-            43,
-            1,
-            342,
+            0,
+            0,
+            2,
+            343,
             0
         ],
         "links": [
             {
                 "rel": "alternate",
                 "type": "text/html",
-                "href": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+                "href": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
             }
         ],
-        "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-        "id": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+        "id": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
         "guidislink": false,
         "content": [
             {
                 "type": "text/html",
                 "language": null,
                 "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"Rep. Alexandria Ocasio-Cortez, D-N.Y., gives remarks to the media outside the House Democratic Caucus meeting in the Longworth House office building on Nov. 10, 2026 in Washington, D.C. Ocasio-Cortez announced Tuesday she plans to run for the U.S. Senate in 2028.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7515x5010+0+0/resize/7515x5010!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F4e%2F751f52ee430b807e5dd75c50ce0d%2Fgettyimages-2304032991.jpg\" /><p>The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028. </p><p>(Image credit: Aaron Schwartz)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069286\" />"
+                "value": "<img alt=\"A water tower is seen July 30 in Plymouth, Minn. A cyberattack targeted the operating technology at water systems in Minnesota, including Plymouth\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7915x5277+0+0/resize/7915x5277!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F2f%2F5abb5c984842a4a2ad4179676b56%2Fap26211784682407.jpg\" /><p>Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.</p><p>(Image credit: Ellen Schmidt)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069939\" />"
             }
         ],
         "authors": [
             {
-                "name": "Elena Moore"
+                "name": "Jenna McLaughlin"
             }
         ],
-        "author": "Elena Moore",
+        "author": "Jenna McLaughlin",
         "author_detail": {
-            "name": "Elena Moore"
+            "name": "Jenna McLaughlin"
         }
     },
     {
-        "title": "A far-right party will lead a German state for the first time since the Nazi era",
+        "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
         "title_detail": {
             "type": "text/plain",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "A far-right party will lead a German state for the first time since the Nazi era"
+            "value": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed"
         },
-        "summary": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
+        "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
         "summary_detail": {
             "type": "text/html",
             "language": null,
             "base": "https://feeds.npr.org/1001/rss.xml",
-            "value": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\""
+            "value": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China."
         },
-        "published": "Tue, 08 Dec 2026 07:29:28 -0500",
+        "published": "Wed, 09 Dec 2026 07:10:33 -0500",
         "published_parsed": [
             2026,
             12,
-            8,
+            9,
             12,
-            29,
-            28,
-            1,
-            342,
+            10,
+            33,
+            2,
+            343,
             0
         ],
         "links": [
             {
                 "rel": "alternate",
                 "type": "text/html",
-                "href": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+                "href": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
             }
         ],
-        "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-        "id": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+        "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+        "id": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
         "guidislink": false,
         "content": [
             {
                 "type": "text/html",
                 "language": null,
                 "base": "https://feeds.npr.org/1001/rss.xml",
-                "value": "<img alt=\"Ulrich Siegmund, leader of the far-right Alternative for Germany party in Saxony-Anhalt, arrives for the constituent session of the new elected German federal state parliament of Saxony-Anhalt in Magdeburg, Germany, on Oct. 6.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6365x4243+0+0/resize/6365x4243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2Fb3%2Fb9e5198a41f4b0f5ed254e593ca5%2Fap26341473771940.jpg\" /><p>A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"</p><p>(Image credit: Matthias Schrader)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-158050\" />"
+                "value": "<img alt=\"The logo of data center company Megaspeed International is pictured at its office in the Ocean Financial Centre in Singapore on Nov. 10, 2026.\" src=\"https://feeds.npr.org/1001/undefined\" /><p>The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.</p><p>(Image credit: Taryn Ng)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-158286\" />"
             }
         ],
         "authors": [
             {
-                "name": "The Associated Press"
+                "name": "Brittney Melton"
             }
         ],
-        "author": "The Associated Press",
+        "author": "Brittney Melton",
         "author_detail": {
-            "name": "The Associated Press"
+            "name": "Brittney Melton"
+        }
+    },
+    {
+        "title": "The best games of 2026, picked by NPR's staff",
+        "title_detail": {
+            "type": "text/plain",
+            "language": null,
+            "base": "https://feeds.npr.org/1001/rss.xml",
+            "value": "The best games of 2026, picked by NPR's staff"
+        },
+        "summary": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
+        "summary_detail": {
+            "type": "text/html",
+            "language": null,
+            "base": "https://feeds.npr.org/1001/rss.xml",
+            "value": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release."
+        },
+        "published": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "published_parsed": [
+            2026,
+            12,
+            9,
+            10,
+            0,
+            0,
+            2,
+            343,
+            0
+        ],
+        "links": [
+            {
+                "rel": "alternate",
+                "type": "text/html",
+                "href": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda"
+            }
+        ],
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+        "id": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+        "guidislink": false,
+        "content": [
+            {
+                "type": "text/html",
+                "language": null,
+                "base": "https://feeds.npr.org/1001/rss.xml",
+                "value": "<img alt=\"undefined\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3122x1754+0+0/resize/3122x1754!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2F3e%2F2b760e1b4472a80a04de32ec0a6d%2Fgames-we-love-20261209.jpg\" /><p>NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release. </p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6047514\" />"
+            }
+        ],
+        "authors": [
+            {
+                "name": "James Perkins Mastromarino"
+            }
+        ],
+        "author": "James Perkins Mastromarino",
+        "author_detail": {
+            "name": "James Perkins Mastromarino"
+        }
+    },
+    {
+        "title": "Syrians celebrate the anniversary of the fall of a dictator",
+        "title_detail": {
+            "type": "text/plain",
+            "language": null,
+            "base": "https://feeds.npr.org/1001/rss.xml",
+            "value": "Syrians celebrate the anniversary of the fall of a dictator"
+        },
+        "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
+        "summary_detail": {
+            "type": "text/html",
+            "language": null,
+            "base": "https://feeds.npr.org/1001/rss.xml",
+            "value": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary"
+        },
+        "published": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "published_parsed": [
+            2026,
+            12,
+            9,
+            10,
+            0,
+            0,
+            2,
+            343,
+            0
+        ],
+        "links": [
+            {
+                "rel": "alternate",
+                "type": "text/html",
+                "href": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary"
+            }
+        ],
+        "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+        "id": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+        "guidislink": false,
+        "content": [
+            {
+                "type": "text/html",
+                "language": null,
+                "base": "https://feeds.npr.org/1001/rss.xml",
+                "value": "<img alt=\"Syrians in the city of Homs celebrate the second anniversary of the overthrow of dictator of Bashar Al-Assad on Dec. 8, 2026.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5568x3712+0+0/resize/5568x3712!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F89%2F24cfb1e14e059ee89a29edc8b1b9%2Fdsc-9245.jpg\" /><p>Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary </p><p>(Image credit: Hasan Belal for NPR)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069812\" />"
+            }
+        ],
+        "authors": [
+            {
+                "name": "Jane Arraf"
+            }
+        ],
+        "author": "Jane Arraf",
+        "author_detail": {
+            "name": "Jane Arraf"
+        }
+    },
+    {
+        "title": "Are you shopping for ACA health insurance? Tell us about your experience",
+        "title_detail": {
+            "type": "text/plain",
+            "language": null,
+            "base": "https://feeds.npr.org/1001/rss.xml",
+            "value": "Are you shopping for ACA health insurance? Tell us about your experience"
+        },
+        "summary": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year.",
+        "summary_detail": {
+            "type": "text/html",
+            "language": null,
+            "base": "https://feeds.npr.org/1001/rss.xml",
+            "value": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year."
+        },
+        "published": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "published_parsed": [
+            2026,
+            12,
+            9,
+            10,
+            0,
+            0,
+            2,
+            343,
+            0
+        ],
+        "links": [
+            {
+                "rel": "alternate",
+                "type": "text/html",
+                "href": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27"
+            }
+        ],
+        "link": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
+        "id": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
+        "guidislink": false,
+        "content": [
+            {
+                "type": "text/html",
+                "language": null,
+                "base": "https://feeds.npr.org/1001/rss.xml",
+                "value": "<img alt=\"With higher costs, millions of enrollees left the Affordable Care Act health insurance marketplaces in 2026.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F27%2F07%2Fe96d584546378c70d4ace5ab304a%2Fgettyimages-1299157563.jpg\" /><p>If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year. </p><p>(Image credit: Joe Raedle)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-157512\" />"
+            }
+        ],
+        "authors": [
+            {
+                "name": "NPR Staff"
+            }
+        ],
+        "author": "NPR Staff",
+        "author_detail": {
+            "name": "NPR Staff"
+        }
+    },
+    {
+        "title": "Legal and media coalition pushes courts for access to denaturalization records",
+        "title_detail": {
+            "type": "text/plain",
+            "language": null,
+            "base": "https://feeds.npr.org/1001/rss.xml",
+            "value": "Legal and media coalition pushes courts for access to denaturalization records"
+        },
+        "summary": "The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help.",
+        "summary_detail": {
+            "type": "text/html",
+            "language": null,
+            "base": "https://feeds.npr.org/1001/rss.xml",
+            "value": "The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help."
+        },
+        "published": "Wed, 09 Dec 2026 05:00:00 -0500",
+        "published_parsed": [
+            2026,
+            12,
+            9,
+            10,
+            0,
+            0,
+            2,
+            343,
+            0
+        ],
+        "links": [
+            {
+                "rel": "alternate",
+                "type": "text/html",
+                "href": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj"
+            }
+        ],
+        "link": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
+        "id": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
+        "guidislink": false,
+        "content": [
+            {
+                "type": "text/html",
+                "language": null,
+                "base": "https://feeds.npr.org/1001/rss.xml",
+                "value": "<img alt=\"The U.S. Department of Justice is seen on Sept. 26, 2025 in Washington, D.C.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5397x3600+0+0/resize/5397x3600!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fe1%2F37dc2df54308b5d0281370822788%2Fgettyimages-2237218439.jpg\" /><p>The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help.</p><p>(Image credit: Samuel Corum)</p><img src=\"https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-158162\" />"
+            }
+        ],
+        "authors": [
+            {
+                "name": "Carrie Johnson"
+            }
+        ],
+        "author": "Carrie Johnson",
+        "author_detail": {
+            "name": "Carrie Johnson"
         }
     }
 ]
